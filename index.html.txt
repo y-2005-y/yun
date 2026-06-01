@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的云端主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero">
+        <h1>👋 你好，我是云端网站</h1>
+        <p>这是一个全新的网站，已部署到全球 CDN</p>
+        <button id="actionBtn">点我有惊喜</button>
+        <div id="message"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

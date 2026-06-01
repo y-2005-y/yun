@@ -1,0 +1,6 @@
+const btn = document.getElementById('actionBtn');
+const msg = document.getElementById('message');
+
+btn.addEventListener('click', () => {
+    msg.textContent = '🎉 恭喜！网站运行正常，已成功部署到云端！';
+});
